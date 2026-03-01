@@ -1,0 +1,1 @@
+When working on this assignment I used some of the Professor's videos to help me complete this assignment, not all of them. While doing this assignment I used CHATGPT and Claude to aid me such as being a debugger, and helping me to figure out code when I got stuck on it or didn't know what to write.

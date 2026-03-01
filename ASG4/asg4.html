@@ -1,0 +1,90 @@
+<!-- asg4.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="asg4.css">
+    <meta charset="utf-8" />
+    <title>Lighting - Assignment 4</title>
+  </head>
+
+  <body>
+    <div id="gamewrap">
+      <canvas id="webgl" width="400" height="400"></canvas>
+      <div id="crosshair"></div>
+    </div>
+
+    <p id="fps">fps: --</p>
+    <div id="numdot"></div>
+
+  <button id="toggleNormalsBtn">Normals: OFF</button>
+
+
+    <p><em><strong>Tip:</strong> Move back until you can see both the sphere and teapot. To control the light manually with X, Y, Z sliders, turn off Animate Light. To see the light orbit in a circle, turn Animate Light on.</em></p>
+
+    <h3>WOW! Features:</h3>
+    <p>
+      <button id="toggleSnowBtn">WOW!: Snow (OFF)</button>
+      <button id="toggleRainBtn">WOW!: Rain (OFF)</button>
+    </p>
+
+    <p>
+      <button id="spawnPenguinBtn">Spawn Penguin</button>
+      <button id="makeWorldInterestingBtn">Make World Interesting</button>
+      <button id="clearObstaclesBtn">Clear Obstacles</button>
+    </p>
+
+    <h3>Controls:</h3>
+    <ul>
+      <li><strong>W</strong> - Move Forward</li>
+      <li><strong>S</strong> - Move Backward</li>
+      <li><strong>A</strong> - Move Left</li>
+      <li><strong>D</strong> - Move Right</li>
+      <li><strong>Q</strong> - Look Left</li>
+      <li><strong>E</strong> - Look Right</li>
+      <li><strong>H</strong> - Attack Penguin</li>
+      <li><strong>F</strong> - Add Block</li>
+      <li><strong>G</strong> - Remove Block</li>
+    </ul>
+
+    <p>
+      Global Rotation:
+      <input
+        type="range"
+        min="-180"
+        max="180"
+        value="0"
+        class="slider"
+        id="globalSlide"
+      />
+    </p>
+
+    <h3>Light Controls</h3>
+
+X: <input type="range" min="-20" max="20" step="0.1" id="lightX">
+<br>
+Y: <input type="range" min="0" max="20" step="0.1" id="lightY">
+<br>
+Z: <input type="range" min="-20" max="20" step="0.1" id="lightZ">
+
+Red <input type="range" id="lightR" min="0" max="1" step="0.01" value="1">
+Green <input type="range" id="lightG" min="0" max="1" step="0.01" value="1">
+Blue <input type="range" id="lightB" min="0" max="1" step="0.01" value="1">
+
+<button id="toggleLightingBtn">Lighting: ON</button>
+
+<button id="toggleSpotBtn">Spotlight: ON</button>
+
+<button id="toggleAnimLightBtn">Animate Light: OFF</button>
+
+    <script src="lib/webgl-utils.js"></script>
+    <script src="lib/webgl-debug.js"></script>
+    <script src="lib/cuon-utils.js"></script>
+    <script src="lib/cuon-matrix-cse160.js"></script>
+    <script src="camera.js"></script>
+    <script src="Triangle.js"></script>
+    <script src="Cube.js"></script>
+    <script src="Sphere.js"></script>
+    <script src="Model.js"></script>
+    <script src="asg4.js"></script>
+  </body>
+</html>

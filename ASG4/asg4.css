@@ -1,0 +1,28 @@
+#gamewrap {
+  position: relative;
+  width: 400px;
+  height: 400px;
+}
+
+#crosshair {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+#crosshair::before,
+#crosshair::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  background: white;
+  transform: translate(-50%, -50%);
+}
+
+#crosshair::before { width: 24px; height: 2px; }
+#crosshair::after  { width: 2px;  height: 24px; }
